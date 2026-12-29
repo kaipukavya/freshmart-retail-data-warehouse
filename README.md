@@ -76,19 +76,4 @@ are read-only inputs to the Python pipeline.
    import `fm_mart_sales`, `fm_mart_payments`, and `fm_mart_inventory`. Follow
    [`docs/powerbi_guide.md`](docs/powerbi_guide.md) for model and measure guidance.
 
-## Project layout
 
-| Path | Purpose |
-| --- | --- |
-| `data/source/` | Original input CSV and JSON files (do not modify). |
-| `data/raw/` | Reserved for unchanged landing copies. |
-| `data/processed/` | Reserved for curated exports. |
-| `data/rejected/` | Timestamped rejected-row CSV outputs. |
-| `sql/` | Source reference, staging/DW DDL, ETL, mart, and validation scripts. |
-| `python/` | Ingestion, data quality, transformations, warehouse, and mart modules. |
-| `logs/` | Runtime logs (Git-ignored). |
-| `powerbi/screenshots/` | Optional report screenshots; create the report in Power BI Desktop. |
-| `docs/` | Overview, architecture, mapping, dictionary, testing, and Power BI guidance. |
-| `tests/` | Focused ingestion, quality, and transformation unit tests. |
-
-Never commit `.env`, credentials, generated logs, or virtual environments.
