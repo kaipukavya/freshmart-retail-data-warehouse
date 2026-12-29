@@ -1,0 +1,51 @@
+product_id,product_name,category,brand,unit_price,active_flag
+1,FreshChoice Laptop,Electronics,FreshChoice,52339.13,1
+2,Nova Mobile Phone,Electronics,Nova,44445.44,0
+3,UrbanLeaf Headphones,Electronics,UrbanLeaf,26365.82,1
+4,DailyNeeds Keyboard,Electronics,DailyNeeds,45275.42,1
+5,BrightHome Smart Watch,Electronics,BrightHome,8451.13,1
+6,Astra Tablet,Electronics,Astra,14087.98,1
+7,ValuePlus Laptop,Electronics,ValuePlus,34669.62,1
+8,FreshChoice Mobile Phone,Electronics,FreshChoice,14252.4,1
+9,Nova Headphones,Electronics,Nova,59142.45,1
+10,UrbanLeaf Keyboard,Electronics,UrbanLeaf,24842.93,1
+11,FreshChoice Rice,Groceries,FreshChoice,180.57,1
+12,Nova Cooking Oil,Groceries,Nova,1576.2,0
+13,UrbanLeaf Wheat Flour,Groceries,UrbanLeaf,1402.95,1
+14,DailyNeeds Sugar,Groceries,DailyNeeds,2431.56,0
+15,BrightHome Tea,Groceries,BrightHome,1970.94,1
+16,Astra Coffee,Groceries,Astra,1749.88,0
+17,ValuePlus Rice,Groceries,ValuePlus,398.57,0
+18,FreshChoice Cooking Oil,Groceries,FreshChoice,484.18,0
+19,Nova Wheat Flour,Groceries,Nova,625.19,1
+20,UrbanLeaf Sugar,Groceries,UrbanLeaf,772.82,1
+21,FreshChoice T-Shirt,Clothing,FreshChoice,2020.27,1
+22,Nova Jeans,Clothing,Nova,1419.09,0
+23,UrbanLeaf Shirt,Clothing,UrbanLeaf,1406.5,1
+24,DailyNeeds Dress,Clothing,DailyNeeds,989.4,1
+25,BrightHome Jacket,Clothing,BrightHome,532.24,1
+26,Astra Shoes,Clothing,Astra,2307.9,1
+27,ValuePlus T-Shirt,Clothing,ValuePlus,258.39,1
+28,FreshChoice Jeans,Clothing,FreshChoice,157.3,0
+29,Nova Shirt,Clothing,Nova,1693.97,1
+30,UrbanLeaf Dress,Clothing,UrbanLeaf,2187.84,1
+31,FreshChoice Mixer Grinder,Home,FreshChoice,2017.49,1
+32,Nova Cookware Set,Home,Nova,1214.1,1
+33,UrbanLeaf Bedsheet,Home,UrbanLeaf,778.87,1
+34,DailyNeeds Lamp,Home,DailyNeeds,553.17,1
+35,BrightHome Storage Box,Home,BrightHome,2406.33,1
+36,Astra Water Bottle,Home,Astra,1874.79,0
+37,ValuePlus Mixer Grinder,Home,ValuePlus,2288.67,1
+38,FreshChoice Cookware Set,Home,FreshChoice,1009.68,1
+39,Nova Bedsheet,Home,Nova,1393.64,1
+40,UrbanLeaf Lamp,Home,UrbanLeaf,970.23,1
+41,FreshChoice Shampoo,Personal Care,FreshChoice,791.8,1
+42,Nova Face Wash,Personal Care,Nova,1296.66,0
+43,UrbanLeaf Soap,Personal Care,UrbanLeaf,1181.03,0
+44,DailyNeeds Toothpaste,Personal Care,DailyNeeds,1911.22,1
+45,BrightHome Moisturizer,Personal Care,BrightHome,2288.4,1
+46,Astra Sunscreen,Personal Care,Astra,802.92,1
+47,ValuePlus Shampoo,Personal Care,ValuePlus,1419.44,1
+48,FreshChoice Face Wash,Personal Care,FreshChoice,1860.89,1
+49,Nova Soap,Personal Care,Nova,674.11,0
+50,UrbanLeaf Toothpaste,Personal Care,UrbanLeaf,759.12,1
